@@ -8,7 +8,7 @@
 
 ## Aim
 
-To design and develop a responsive **Online Student Application / Registration Form** using **HTML, CSS, JavaScript, jQuery, and PHP** that validates student input on both the client side and server side, and displays the submitted application details in a neatly formatted, printable browser summary using PHP (without a database).
+To design and develop a responsive **Online Student Application / Registration Form** using **HTML, CSS, JavaScript, jQuery, and PHP** that validates student input on both the client side and server side, and displays the submitted application details in a neatly formatted, printable browser summary using PHP and store the submitted details in MySQL database. 
 
 ---
 
@@ -19,7 +19,7 @@ To design and develop a responsive **Online Student Application / Registration F
 - **JavaScript** – Client-side helper logic and HTML5 `invalid` event handling
 - **jQuery (CDN)** – Form card fade-in animation, input focus highlight, live character count, selected skills count, and inline validation with error messages
 - **PHP** – POST request handling, server-side validation, XSS protection (`htmlspecialchars()`), Application ID generation, submission timestamp (`date()`), and formatted output table
-- **Database:** Not used (not required for this lab exercise)
+- **Database:** MySQL is used to store the submitted form details. Database credentials in submit.php are replaced with placeholders for security 
 
 ---
 
@@ -28,7 +28,7 @@ To design and develop a responsive **Online Student Application / Registration F
 ```text
 4PM24CS164_Thakshashree_SC_BCS504L_PartB/
 ├── index.php        # Student application/registration form
-├── submit.php       # Server-side validation & formatted submission summary
+├── submit.php       # Server-side validation & formatted submission summary and MySQL database storage.
 ├── css/
 │   └── style.css    # Responsive plum/indigo & lavender styles + print CSS
 ├── js/
@@ -70,8 +70,7 @@ To design and develop a responsive **Online Student Application / Registration F
    ```text
    C:\xampp\htdocs\4PM24CS164_Thakshashree_SC_BCS504L_PartB
    ```
-3. Open the **XAMPP Control Panel** and click **Start** next to **Apache**.
-   *(MySQL is not required since no database is used.)*
+3. Open the **XAMPP Control Panel** and click **Start** next to **Apache** and **MySQL**. Create the database and table, then update the database credential's in submit.php.
 4. Open a web browser and visit:
    ```text
    http://localhost/4PM24CS164_Thakshashree_SC_BCS504L_PartB/index.php
